@@ -68,6 +68,7 @@
       description: ["Auto-merge App Updates"],
       matchFileNames: ["**/docker-bake.hcl"],
       automerge: true,
+      automergeStrategy: "rebase",
       ignoreTests: false,
     },
     {
