@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=github-releases depName=aws/rolesanywhere-credential-helper
-  default = "1.8.6"
+  default = "1.8.7"
 }
 
 variable "SOURCE" {
